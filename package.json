@@ -1,0 +1,28 @@
+{
+  "name": "@mazhu/pkgstat",
+  "version": "1.0.0",
+  "description": "npm 包分析 CLI - 大小、依赖树、下载量统计",
+  "main": "src/index.js",
+  "bin": {
+    "pkgstat": "./bin/pkgstat.js"
+  },
+  "scripts": {
+    "test": "node bin/pkgstat.js"
+  },
+  "keywords": ["npm", "package", "analyze", "bundlephobia", "cli"],
+  "author": "mazhu",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1",
+    "node-fetch": "^2.7.0"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/deepdadou/pkgstat.git"
+  }
+}
